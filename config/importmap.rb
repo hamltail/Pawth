@@ -13,4 +13,4 @@ pin 'emoji-picker-element',
 pin 'emoji-i18n-ja',
     to: 'https://cdn.jsdelivr.net/npm/emoji-picker-element@1.29.1/i18n/ja.js'
 
-pin 'gsap', to: 'https://ga.jspm.io/npm:gsap@3.12.2/index.js'
+pin 'gsap' # @3.12.2
