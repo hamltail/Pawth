@@ -30,7 +30,7 @@ Alternative: [Vercel](https://pawth-lp.vercel.app/)
 | Category       | Technology                                            |
 | -------------- | ----------------------------------------------------- |
 | Frontend       | Haml, Tailwind CSS, JavaScript, Turbo, Stimulus, GSAP |
-| Backend        | Ruby 4.0.7, Rails 8.1.4                               |
+| Backend        | Ruby 4.0.10, Rails 8.1.4.1                            |
 | Database       | PostgreSQL 18                                         |
 | Authentication | Devise                                                |
 | Testing        | RSpec, FactoryBot, SimpleCov, Playwright, axe-core    |
@@ -108,7 +108,8 @@ flowchart TD
 
 このリポジトリは、ポートフォリオ目的で公開しています。
 
-著作権は作者に帰属します。  
+著作権は作者に帰属します。
+
 無断転載・再配布・商用利用はご遠慮ください。
 
 This repository is published for portfolio purposes only.
