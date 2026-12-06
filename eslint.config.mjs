@@ -3,6 +3,10 @@ import globals from 'globals';
 import prettierRecommended from 'eslint-plugin-prettier/recommended';
 
 export default [
+  {
+    ignores: ['vendor/javascript/**'],
+  },
+
   // ESLint公式recommendedルールセット
   js.configs.recommended,
 
