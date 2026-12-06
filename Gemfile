@@ -26,12 +26,10 @@ gem 'turbo-rails'
 
 group :development, :test do
   gem 'brakeman', require: false
-  gem 'capybara'
   gem 'debug', require: 'debug/prelude'
   gem 'dotenv-rails'
   gem 'rspec-rails'
   gem 'rubocop-rails-omakase', require: false
-  gem 'selenium-webdriver'
   gem 'simplecov', require: false
 end
 
